@@ -1,0 +1,9 @@
+# S8: Dan delays 4s to all other active peers; sends D1 concurrently
+wait_peers 5
+delay 9000 4000
+delay 9001 4000
+delay 9002 4000
+sleep 2000
+send D1
+sleep 8000
+quit

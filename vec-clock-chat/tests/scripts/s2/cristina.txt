@@ -1,0 +1,4 @@
+# S2: Cristina just listens; should see BUFFERED then DEBUFFERED for B1
+wait_peers 2
+sleep 8000
+quit

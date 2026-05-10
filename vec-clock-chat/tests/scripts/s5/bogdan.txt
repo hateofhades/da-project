@@ -1,0 +1,9 @@
+# S5: Bogdan delays to Cristina 1s and sends B1 then B2 (both causally after A1)
+wait_peers 2
+delay 9002 1000
+sleep 1500
+send B1
+sleep 100
+send B2
+sleep 6000
+quit

@@ -1,0 +1,4 @@
+# S8: Florin is the pure observer — no delays, receives all 5 messages in causal order
+wait_peers 5
+sleep 12000
+quit

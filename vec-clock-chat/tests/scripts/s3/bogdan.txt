@@ -1,0 +1,5 @@
+# S3 Late join: Bogdan joins after Ana has been running for 3s
+wait_peers 1
+send B1
+sleep 1000
+quit

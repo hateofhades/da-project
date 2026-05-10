@@ -1,0 +1,4 @@
+# S6 Concurrent: Cristina should see DELIVERED for both A1 and B1, no BUFFERED
+wait_peers 2
+sleep 2000
+quit

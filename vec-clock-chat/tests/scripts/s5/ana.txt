@@ -1,0 +1,8 @@
+# S5 Multiple buffered: Ana delays to Cristina 4s; Bogdan sends B1 and B2 (both after A1)
+# Cristina should buffer both B1 and B2, then deliver all three in causal order
+wait_peers 2
+delay 9002 4000
+sleep 800
+send A1
+sleep 7000
+quit

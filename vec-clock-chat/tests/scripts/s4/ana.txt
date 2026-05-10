@@ -1,0 +1,8 @@
+# S4 Chain violation: Ana delays to Cristina 4s; Bogdan also delays to Cristina 2s
+# Cristina receives B1 (which depends on A1) before A1 -> buffers B1
+wait_peers 2
+delay 9002 4000
+sleep 800
+send A1
+sleep 7000
+quit

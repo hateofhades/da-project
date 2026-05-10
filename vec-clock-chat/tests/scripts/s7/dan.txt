@@ -1,0 +1,7 @@
+# S7: Dan waits 2500ms (receives A1 at ~2001ms), sends D1 with 1s delay to Florin
+wait_peers 5
+delay 9005 1000
+sleep 2500
+send D1
+sleep 5000
+quit

@@ -1,0 +1,6 @@
+# S2: Bogdan waits long enough to have received A1, then sends B1 (causally after A1)
+wait_peers 2
+sleep 1500
+send B1
+sleep 5000
+quit

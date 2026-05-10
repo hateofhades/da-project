@@ -1,0 +1,6 @@
+# S1 Baseline: Cristina sends after another short stagger
+wait_peers 2
+sleep 200
+send C1
+sleep 1000
+quit

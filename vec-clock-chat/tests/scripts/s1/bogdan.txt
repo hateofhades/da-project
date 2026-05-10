@@ -1,0 +1,6 @@
+# S1 Baseline: Bogdan sends after a short stagger
+wait_peers 2
+sleep 100
+send B1
+sleep 1000
+quit

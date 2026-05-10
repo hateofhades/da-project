@@ -1,0 +1,4 @@
+# S5: Cristina should buffer B1 and B2, then debuffer both after A1 arrives
+wait_peers 2
+sleep 9000
+quit

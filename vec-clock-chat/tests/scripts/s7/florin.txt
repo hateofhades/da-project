@@ -1,0 +1,4 @@
+# S7: Florin observes; buffers B1/C1/D1/E1 until A1 arrives (~7s after wait_peers), then debuffers all four
+wait_peers 5
+sleep 12000
+quit

@@ -1,0 +1,5 @@
+# S1 Baseline: 3 peers, no delays, expect no causality violations
+wait_peers 2
+send A1
+sleep 1000
+quit

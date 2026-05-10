@@ -1,0 +1,7 @@
+# S7: Ana delays to Florin 5s; sleeps 2s first so all JOINs complete with vc=[0,...] before A1
+wait_peers 5
+delay 9005 5000
+sleep 2000
+send A1
+sleep 6000
+quit

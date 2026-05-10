@@ -1,0 +1,7 @@
+# S2 Single violation: Ana delays to Cristina so B1 (which depends on A1) arrives first
+wait_peers 2
+delay 9002 3000
+sleep 800
+send A1
+sleep 6000
+quit

@@ -1,0 +1,4 @@
+# S4: Cristina just listens; should see B1 buffered then A1 delivered then B1 debuffered
+wait_peers 2
+sleep 9000
+quit

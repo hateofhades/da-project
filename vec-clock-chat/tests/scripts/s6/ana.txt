@@ -1,0 +1,6 @@
+# S6 Concurrent: Ana and Bogdan send simultaneously with no causal dependency
+# Cristina should deliver both without buffering
+wait_peers 2
+send A1
+sleep 1000
+quit

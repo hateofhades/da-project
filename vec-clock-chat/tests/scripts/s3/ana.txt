@@ -1,0 +1,6 @@
+# S3 Late join: Ana starts first, Bogdan joins 3s later; both should see each other's JOIN
+sleep 3000
+wait_peers 1
+send A1
+sleep 1000
+quit

@@ -1,0 +1,6 @@
+# S8: Bogdan delays 4s to all other active peers; sends B1 concurrently
+wait_peers 5
+sleep 2000
+send B1
+sleep 8000
+quit

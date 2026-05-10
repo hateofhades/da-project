@@ -1,0 +1,6 @@
+# S8: Elena has no delays; receives A1/B1/C1/D1 at ~2s, sends E1 depending on all four
+wait_peers 5
+sleep 3000
+send E1
+sleep 7000
+quit
